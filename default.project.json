@@ -1,0 +1,27 @@
+{
+    "name": "polyui",
+    "tree": {
+        "$className": "Game",
+        "Hidden": {
+            "Shared": {
+                "$path": "dist/shared"
+            },
+            "rbxts_include": {
+                "$path": "include",
+                "node_modules": {
+                    "$path": "node_modules/@rbxts"
+                }
+            }
+        },
+        "ScriptService": {
+            "Server": {
+                "$path": "dist/server"
+            }
+        },
+        "PlayerDefaults": {
+            "Client": {
+                "$path": "dist/client"
+            }
+        }
+    }
+}

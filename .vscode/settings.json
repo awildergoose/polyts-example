@@ -1,0 +1,11 @@
+{
+    "luau-lsp.types.definitionFiles": {
+        "@polytoria": "G:/steve/polytoria-luau/generated/generated.d.luau"
+    },
+    "luau-lsp.fflags.sync": false,
+    "luau-lsp.types.documentationFiles": [
+        "G:/steve/polytoria-luau/generated/generated.docs.json"
+    ],
+    "luau-lsp.fflags.enableNewSolver": true,
+    "luau-lsp.platform.type": "standard"
+}
